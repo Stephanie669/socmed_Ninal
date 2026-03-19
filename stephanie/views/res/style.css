@@ -1,0 +1,86 @@
+body{
+    background-color: #ff6633;
+    font-family: 'Calibri';
+}
+
+.registration-form{
+    background-color: #ddeeff;
+    padding: 1em;
+    width:30%;
+    margin:2em auto;
+   
+}
+input{
+    display: block;
+    width:90%;
+    margin: .5em auto;
+    padding: .5em;
+    margin-top: .1em;
+    border-radius: 5px;
+    border: solid 1px antiquewhite;
+}
+label{
+    font-size: .8em;
+   
+}
+input [type='submit']{
+    background-color: #fd2e17;
+    color: #ffffff;
+}
+.navbar{
+    background-color: #ffcccc;
+}
+.right-nav {
+    text-align: right;
+}
+right-nav li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;    
+}
+.right-nav li:hover{
+    background-color:#ff0033;
+}
+a{
+    text-decoration: none;
+    color: #00499c;
+}
+.left-nav{
+    text-align: left;
+    display:inline-block;
+    width:65%;
+}
+.left-nav li{
+    list-style-type: none;
+    display:inline-block;
+    padding:1em;
+}  
+.left-nav li:hover{
+    background-color: #f06292;
+}
+.left-nav li:active{
+    background-color: #adbecf;
+}
+.logo{
+    background-image:url('logo.png');
+    background-size:75%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width:1em;
+}
+a{
+    text-decoration:none;
+    color: #00499c;
+}
+.title{
+    font-size: 1.2em;
+    font-weight:bold;
+    text-align: center;
+    color: #000025;
+}
+.alert{
+    font-size: .8em;
+    font-weight: bold;
+    text-align: center;
+    color: #f05555;
+}
